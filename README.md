@@ -1,4 +1,4 @@
-# Options Pricing & Volatility
+# Options Pricing Engine
 
 A Python implementation of European option pricing, built to work through
 derivative pricing theory from first principles and extend it to real market data.
